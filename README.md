@@ -1,10 +1,10 @@
-Hi 👋 My name is Avi
+I'm Avi
 ===================================
 
 CS Student @MUJ
 ---------------
 
-I'm a BTech Computer Science student at MUJ, passionate about - AI, Fintech, Quant- Financial Markets and Creative Content. Still getting into the world of coding
+I'm a BTech Computer Science student at MUJ, passionate about - AI, Fintech, Quant- Financial Markets and Creative Content
 
 * 🌍  I'm based in Jaipur
 * ✉️  You can contact me at [aviyanshmanchanda@gmail.com](mailto:aviyanshmanchanda@gmail.com )
